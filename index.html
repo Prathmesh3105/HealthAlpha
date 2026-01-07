@@ -1,0 +1,155 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music - HealthAlpha</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <button class="back-btn" onclick="window.history.back()">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <h1 class="header-title">Music</h1>
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Featured Section -->
+            <section class="featured-section">
+                <div class="featured-card">
+                    <div class="featured-overlay"></div>
+                    <div class="featured-content">
+                        <span class="featured-tag">Featured Playlist</span>
+                        <h2 class="featured-title"> Meditation</h2>
+                        <p class="featured-subtitle">Calm your mind with peaceful melodies</p>
+                        <button class="play-btn" onclick="window.location.href='./pages/player.php?song=Peaceful Morning'">
+                            <i class="fas fa-play"></i>
+                            Play Now
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Categories Section -->
+            <section class="categories-section">
+                <div class="section-header">
+                    <h2 class="section-title">Browse Categories</h2>
+                    <a href="pages/categories.html" class="see-all">See All</a>
+                </div>
+
+                <div class="categories-grid">
+                    <a href="pages/Meditation.php" class="category-card" data-category="meditation">
+                        <div class="category-icon meditation">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3 class="category-name">Meditation</h3>
+                        <p class="category-count">10 Songs</p>
+                    </a>
+
+                    <a href="pages/Yoga.php" class="category-card" data-category="yoga">
+                        <div class="category-icon yoga">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 class="category-name">Yoga</h3>
+                        <p class="category-count">10 Songs</p>
+                    </a>
+
+                    <a href="pages/Sleep.php" class="category-card" data-category="sleep">
+                        <div class="category-icon sleep">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <h3 class="category-name">Sleep</h3>
+                        <p class="category-count">10 Songs</p>
+                    </a>
+
+                    <a href="pages/Focus.php" class="category-card" data-category="focus">
+                        <div class="category-icon focus">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="category-name">Focus</h3>
+                        <p class="category-count">10 Songs</p>
+                    </a>
+
+                    <a href="pages/Nature.php" class="category-card" data-category="nature">
+                        <div class="category-icon nature">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="category-name">Nature</h3>
+                        <p class="category-count">10 Songs</p>
+                    </a>
+
+                    <a href="pages/Energy.php" class="category-card" data-category="energy">
+                        <div class="category-icon energy">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="category-name">Energy</h3>
+                        <p class="category-count">10 Songs</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Recently Played -->
+            <section class="recent-section">
+                <div class="section-header">
+                    <h2 class="section-title">Recently Played</h2>
+                </div>
+
+                <div class="recent-list">
+                    <div class="recent-item">
+                        <div class="recent-cover">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="recent-info">
+                            <h4 class="recent-title">Peaceful Morning</h4>
+                            <p class="recent-artist">Meditation</p>
+                        </div>
+                        <button class="recent-play" onclick="window.location.href='./pages/player.php?song=Peaceful Morning'">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+
+                    <div class="recent-item">
+                        <div class="recent-cover nature-bg">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <div class="recent-info">
+                            <h4 class="recent-title">Ocean Waves</h4>
+                            <p class="recent-artist">Nature</p>
+                        </div>
+                        <button class="recent-play" onclick="window.location.href='./pages/player.php?song=Ocean Waves'">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+
+                    <div class="recent-item">
+                        <div class="recent-cover sleep-bg">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <div class="recent-info">
+                            <h4 class="recent-title">Deep Sleep</h4>
+                            <p class="recent-artist">Sleep</p>
+                        </div>
+                        <button class="recent-play" onclick="window.location.href='./pages/player.php?song=Deep Sleep   '">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
